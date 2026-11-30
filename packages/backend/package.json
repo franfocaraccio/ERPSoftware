@@ -18,11 +18,11 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.122",
+    "@ai-sdk/openai": "^4.0.125",
     "@erp/core": "workspace:*",
-    "@trpc/server": "^11.29.5",
-    "ai": "^7.0.179",
-    "better-auth": "^1.7.27",
+    "@trpc/server": "^11.32.2",
+    "ai": "^7.0.183",
+    "better-auth": "^1.7.28",
     "cors": "^2.8.6",
     "drizzle-orm": "^0.45.4",
     "express": "^5.3.0",
