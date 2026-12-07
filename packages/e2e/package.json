@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@erp/core": "workspace:*",
-    "@playwright/test": "^1.57.0",
+    "@playwright/test": "^1.65.2",
     "tsx": "^4.23.15",
     "write-excel-file": "^4.1.1"
   }
