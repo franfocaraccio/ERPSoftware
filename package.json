@@ -20,9 +20,9 @@
     "format": "biome format --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^26.6.6",
-    "turbo": "^2.11.13",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.12",
+    "turbo": "^2.11.14",
     "typescript": "^7.0.2"
   }
 }
